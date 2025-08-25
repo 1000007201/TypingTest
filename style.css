@@ -1,0 +1,28 @@
+
+body{
+    margin: 0px;
+}
+
+.main{
+    height: 99vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(241, 239, 213);
+    margin: 0px;
+    padding: 0px;
+}
+
+.second-main{
+    height: 40%;
+    width: 50%;
+    background-color: rgb(245, 245, 159);
+    border-radius: 17px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.contents{
+    height: 80%;
+    width: 80%;
+    padding: 10px 10px;
+}
